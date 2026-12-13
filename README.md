@@ -1,14 +1,20 @@
 # DockBench · 分子对接工作台
 
-[下载 Windows v14 测试版](https://github.com/calor314/DockBench/releases/download/v14/dockbench_pkg_v14.zip) · [版本记录](https://github.com/calor314/DockBench/releases) · [反馈问题](https://github.com/calor314/DockBench/issues)
+[下载 Windows v15 测试版](https://github.com/calor314/DockBench/releases/download/v15/dockbench_pkg_v15.zip) · [版本记录](https://github.com/calor314/DockBench/releases) · [反馈问题](https://github.com/calor314/DockBench/issues)
 
 DockBench 将结构导入、格式转换、批量对接、构象查看和报告导出放在同一个中文桌面界面中，方便药学学生和研究人员保留完整的操作记录。
 
 DockBench is a Windows desktop interface for local molecular docking. It supports sequential and parallel jobs, redocking analysis and editable reports in Chinese and English. This repository distributes the Windows client and documentation. Docking engines are installed separately.
 
+## v15 多链蛋白导入
+
+输入 PDB 编号后点击「识别蛋白链与共晶配体」，再按配体名称、所属链和残基编号选择参考位点。工作台会填入 4 Å 内的邻近蛋白链。你可以勾选要保留的链，也可以用英文逗号分隔链号。只做重对接时，勾选验证并留空待测配体即可。
+
+识别使用首个结构模型，链号区分大小写，当前受体输出支持单字符字母或数字链号。请核对生物学组装、缺失残基和辅因子。中英文 Word 报告会记录导入的受体链和参考位点。
+
 ## 快速开始
 
-1. 下载 **dockbench_pkg_v14.zip**，完整解压到可写目录。为兼容旧版工具，建议使用英文和数字命名文件夹。
+1. 下载 **dockbench_pkg_v15.zip**，完整解压到可写目录。为兼容旧版工具，建议使用英文和数字命名文件夹。
 2. 双击 **DockBench.exe**。无需单独安装 Python，窗口依赖 Microsoft Edge WebView2 Runtime。
 3. 打开「环境与路径」，点击「自动探测」。漏检时可用「选文件」或「打开文件夹」指定软件，核对版本后保存。
 4. 导入本地文件，或联网从 RCSB PDB 和 PubChem 获取结构。核对蛋白链、口袋和配体信息。
@@ -38,6 +44,6 @@ AutoDock4 统计可解析的运行记录。Vina 统计输出构象，不能将�
 
 ## 文件校验
 
-dockbench_pkg_v14.zip · SHA-256
+dockbench_pkg_v15.zip · SHA-256
 
-    c9c0028a69663ad36d554741b3974ec22de6cf2508d6b52022398567c8217955
+    f93e1cdcef0c13dc30f31fa093d29a3fc160dad624ab67b8974a29e14b8510dc
